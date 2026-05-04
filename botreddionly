@@ -1,24 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Continuar</title>
+
+  <!-- Redirecionamento automático em 3 segundos -->
+  <meta http-equiv="refresh" content="3;url=https://t.me/onlynet9bot">
 
   <script>
     setTimeout(function () {
-      window.location.href = "https://t.me/onlynet9bot";
+      window.location.replace("https://t.me/onlynet9bot");
     }, 3000);
   </script>
 </head>
 
-<body style="font-family: Arial, sans-serif; text-align: center; padding: 40px;">
-  <h2>Redirecionando...</h2>
-  <p>Aguarde alguns segundos para continuar.</p>
+<body style="margin:0; font-family:Arial, sans-serif; background:#ffffff; color:#111; display:flex; align-items:center; justify-content:center; min-height:100vh; text-align:center;">
 
-  <p>
-    Se não for redirecionado automaticamente,
-    <a href="https://t.me/onlynet9bot">clique aqui</a>.
-  </p>
+  <div style="max-width:420px; padding:24px;">
+    <h2 style="margin-bottom:12px;">Redirecionando...</h2>
+
+    <p style="font-size:16px; line-height:1.5;">
+      Aguarde alguns segundos para continuar.
+    </p>
+
+    <p style="font-size:14px; margin-top:20px;">
+      Se não for redirecionado automaticamente,
+      <a href="https://t.me/onlynet9bot" style="color:#0088cc; font-weight:bold;">
+        clique aqui
+      </a>.
+    </p>
+  </div>
+
 </body>
 </html>
